@@ -107,11 +107,11 @@ recent_ships:
 *Auto-updates every 6 hours via GitHub Actions.*
 
 <!-- LATEST_COMMITS:START -->
-- **vinayvadlakondagoud** — chore: refresh latest commits ([commit](https://github.com/vinayvadlakondagoud/vinayvadlakondagoud/commit/b9221df033ea7679ca3c8fb4d607a2a68034126c))
+- **alluarjun-fanverse** — Add a screenshot of the live hero to the README ([commit](https://github.com/vinayvadlakondagoud/alluarjun-fanverse/commit/aa454969eac89dbe0f01806a127c710284b91acb))
+- **vinayvadlakondagoud** — chore: refresh latest commits ([commit](https://github.com/vinayvadlakondagoud/vinayvadlakondagoud/commit/872f0514723bc98fa9debdbc9c80ef3d6b551f0e))
 - **portfolio** — Sync portfolio content with latest resume and live site URL ([commit](https://github.com/vinayvadlakondagoud/portfolio/commit/fae0b3a5f2e563186cd41f62835d127c02d06e3b))
 - **NotesApp** — Enhance home page hero and background styling ([commit](https://github.com/vinayvadlakondagoud/NotesApp/commit/2edc8d1534f931f31b52fc9f5e8efeee4bffc516))
 - **moviesweb** — Merge remote-tracking branch 'origin/main' ([commit](https://github.com/vinayvadlakondagoud/moviesweb/commit/f0a4e3a34f8d935a83e9d145415def76825572cb))
-- **alluarjun-fanverse** — Rebuild PhotoGallery as a 3D coverflow exhibition stage ([commit](https://github.com/vinayvadlakondagoud/alluarjun-fanverse/commit/70a264277efee65902a4ee4b3788f6bd84f75d0e))
 <!-- LATEST_COMMITS:END -->
 
 ---
